@@ -4,7 +4,11 @@
 
 **Yongzhen Li | November 2026**
 
-![Research overview](media/hero_openvla_libero.png)
+
+
+https://github.com/user-attachments/assets/8652c236-2c38-4edb-9b23-1aafb1fc7a8f
+
+
 
 This project studies how temporary visual occlusion affects robotic grasping and how lightweight state estimation and action-level interventions can support more reliable manipulation. I built an experimental pipeline around a **frozen OpenVLA-7B policy** in **LIBERO Spatial**, then used controlled occlusion, trajectory-level logging, learned contact-state estimation, and same-state action probes to investigate failure mechanisms around grasp execution.
 
